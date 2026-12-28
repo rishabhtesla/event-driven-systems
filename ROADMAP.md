@@ -9,6 +9,15 @@
 - [x] Real embedded Kafka producer/key/partition/offset test
 - [x] Kafka producer idempotence and acks=all configuration
 
+## Written senior curriculum
+
+- [x] Kafka producer/consumer/group/offset/rebalance semantics guide
+- [x] Broker-versus-business exactly-once, schema evolution, and retry/DLT/replay guides
+- [x] RabbitMQ/SQS/CDC comparison and capacity/operations/security guide
+- [x] Senior interview playbook, scenarios, and progress checklist
+
+These checks describe written, offline-first material only. They do not make a broker, schema registry, relay, consumer group test, cloud queue, or operations stack runnable. See [Senior Curriculum](SENIOR_CURRICULUM.md) for the implementation boundary.
+
 ## Next Kafka depth
 
 - [ ] Transactional outbox relay to Kafka

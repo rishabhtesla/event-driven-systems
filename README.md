@@ -44,6 +44,15 @@ KafkaOrderPublisher
 | [08 Schema evolution](chapters/08-schema-evolution/README.md) | How can event contracts change safely? |
 | [09 Failure labs](chapters/09-failure-labs/README.md) | Which commit/acknowledgment windows must be tested? |
 
+## Senior offline-first curriculum
+
+The senior sequence adds written design practice only. It deliberately keeps the deterministic in-memory model, the embedded Kafka test, and future broker integrations distinct.
+
+- [Senior curriculum map](SENIOR_CURRICULUM.md): Kafka semantics, exactly-once boundaries, schemas, retry/replay, broker selection, capacity, and scenarios.
+- [Senior interview playbook](SENIOR_PLAYBOOK.md): answer structure, timed drills, and red-flag repairs.
+- [Senior progress checklist](PROGRESS.md): evidence-based review.
+- Guides: [Kafka producer/consumer/rebalances](guides/10-kafka-producer-consumer-rebalances.md), [broker versus business exactly-once](guides/11-broker-vs-business-exactly-once.md), [schema evolution](guides/12-event-schema-evolution.md), [retry/DLT/replay](guides/13-retry-dlt-replay.md), [Kafka/RabbitMQ/SQS/CDC selection](guides/14-broker-and-cdc-selection.md), [capacity/operations/security](guides/15-capacity-operations-security.md), and [senior scenarios](guides/16-senior-event-scenarios.md).
+
 ## Honest scope
 
-The core delivery engine is a deterministic teaching model, not Kafka/RabbitMQ/SQS. The embedded Kafka test is real Kafka. RabbitMQ and SQS runtime labs require Docker or AWS and remain future modules because Docker is not available in this environment.
+The core delivery engine is a deterministic teaching model, not Kafka/RabbitMQ/SQS. The embedded Kafka test is real Kafka and only proves keyed producer/partition/offset behavior. It does not implement consumer groups, rebalances, durable inbox/outbox, retry topics, schema registry, broker operations, or a live relay. RabbitMQ, SQS, and CDC runtime labs remain future integrations; no cloud calls or credentials are required for this curriculum.
